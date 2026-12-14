@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+}
+
+.vendingb {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.vendingb > img:first-child {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.v1-1 {
+    position: absolute;
+    top: 20px;
+    right: 280px;
+    z-index: 10;
+    width: 380px;
+    height: auto;
+}
+
+.v1-2 {
+    position: absolute;
+    top: 20px;
+    right: 660px;
+    z-index: 10;
+    width: 380px;
+    height: auto;
+}
+
+.v2 {
+    position: absolute;
+    top: 20px;
+    right: 0px;
+    z-index: 10;
+    width: 290px;
+    height: auto;
+}
+
+.v3-1 {
+    position: absolute;
+    top: 65px;
+    right: 20px;
+    z-index: 10;
+    width: 230px;
+    height: auto;
+}
+
+.v3-2 {
+    position: absolute;
+    top: 65px;
+    left: 500px;
+    z-index: 10;
+    width: 230px;
+    height: auto;
+}
+
+.v4 {
+    position: absolute;
+    top: 160px;
+    right: 180px;
+    z-index: 10;
+    width: 300px;
+    height: auto;
+}
+
+.i1 {
+    position: absolute;
+    bottom: 20px;
+    left: 1340px;
+    z-index: 20;
+    width: 200px;
+    height: auto;
+}

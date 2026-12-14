@@ -1,0 +1,68 @@
+        body {
+            margin: 0;
+        }
+        
+        .roadb {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+        }
+        
+        .roadb > img:first-child {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .r1 {
+            position: absolute;
+            top: 5vh;
+            right: 15vw;
+            z-index: 10;
+            width: 13dvw;
+            height: auto;
+        }
+
+        .r1 img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .r2-1 {
+            position: absolute;
+            top: 40vh;
+            left: 6vw;
+            z-index: 10;
+            width: 200px;
+            height: auto;
+        }
+
+        .r2-2 {
+            position: absolute;
+            top: 39vh;
+            left: 27vw;
+            z-index: 10;
+            width: 200px;
+            height: auto;
+        }
+
+        .r2-3 {
+            position: absolute;
+            top: 38vh;
+            left: 750px;
+            z-index: 10;
+            width: 200px;
+            height: auto;
+        }
+
+        .i1 {
+            position: absolute;
+            bottom: 20px;
+            left: 1340px;
+            z-index: 20;
+            width: 200px;
+            height: auto;
+        }

@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+}
+
+.crosswalkb {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.crosswalkb > img:first-child {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.c1 {
+    position: absolute;
+    top: 40px;
+    right: 20px;
+    z-index: 10;
+    width: 390px;
+    height: auto;
+}
+
+.c1 img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.c2 {
+    position: absolute;
+    bottom: 60px;
+    right: 160px;
+    z-index: 20;
+    width: 130px;
+    height: auto;
+}
+
+.c3 {
+    position: absolute;
+    top: 400px;
+    right: 250px;
+    z-index: 10;
+    width: 1300px;
+    height: auto;
+}
+
+.i1 {
+    position: absolute;
+    bottom: 20px;
+    left: 1340px;
+    z-index: 100;
+    width: 200px;
+    height: auto;
+}
